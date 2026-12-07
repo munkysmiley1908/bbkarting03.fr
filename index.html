@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BB Karting 03 — Soutenez Bastien Barba | Championnat de France Junior 2027</title>
+  <meta name="description" content="Soutenez Bastien Barba (BB Karting 03) sélectionné pour le Championnat de France Junior 2027 FFSA Academy. Dons en ligne et formules de sponsoring." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,600;0,700;0,800;0,900;1,800;1,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #090a0f;
+      --bg-card: #12151f;
+      --bg-card-hover: #181c29;
+      --red-primary: #e10600;
+      --red-glow: rgba(225, 6, 0, 0.35);
+      --gold: #f59e0b;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: rgba(255, 255, 255, 0.1);
+      --whatsapp: #25D366;
+      --facebook: #1877F2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.55;
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(225, 6, 0, 0.18) 0%, transparent 50%),
+        linear-gradient(45deg, rgba(255,255,255,0.02) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(255,255,255,0.02) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, rgba(255,255,255,0.02) 75%),
+        linear-gradient(-45deg, transparent 75%, rgba(255,255,255,0.02) 75%);
+      background-size: 100% 100%, 28px 28px, 28px 28px, 28px 28px, 28px 28px;
+      background-position: 0 0, 0 0, 0 14px, 14px -14px, -14px 0;
+      min-height: 100vh;
+    }
+
+    h1, h2, h3, .racing-font {
+      font-family: 'Exo 2', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+    }
+
+    /* Header & Logo */
+    .hero {
+      text-align: center;
+      padding: 20px 16px 28px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .logo-badge {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .logo-bb {
+      font-family: 'Exo 2', sans-serif;
+      font-weight: 900;
+      font-style: italic;
+      font-size: 3.1rem;
+      line-height: 0.9;
+      color: var(--red-primary);
+      text-shadow: 0 4px 22px var(--red-glow);
+      letter-spacing: -0.03em;
+    }
+
+    .logo-karting {
+      font-family: 'Exo 2', sans-serif;
+      font-weight: 900;
+      font-style: italic;
+      font-size: 1.45rem;
+      letter-spacing: 0.14em;
+      color: #ffffff;
+      margin-top: 2px;
+    }
+
+    .logo-03 {
+      display: inline-block;
+      background: var(--red-primary);
+      color: #fff;
+      font-family: 'Exo 2', sans-serif;
+      font-weight: 900;
+      font-style: italic;
+      font-size: 1.05rem;
+      padding: 1px 16px;
+      border-radius: 4px;
+      transform: skewX(-12deg);
+      margin-top: 4px;
+    }
+
+    .pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(245, 158, 11, 0.14);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      color: #fbbf24;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.55rem, 5vw, 2.25rem);
+      font-weight: 900;
+      font-style: italic;
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 span {
+      color: var(--red-primary);
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+      max-width: 580px;
+      margin: 0 auto;
+    }
+
+    /* Navigation Tabs */
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: var(--bg-card);
+      padding: 6px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-family: 'Exo 2', sans-serif;
+      font-weight: 800;
+      font-size: 0.95rem;
+      padding: 12px 10px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--red-primary);
+      color: #fff;
+      box-shadow: 0 4px 16px var(--red-glow);
+    }
+
+    .section-panel {
+      display: none;
+    }
+    .section-panel.active {
+      display: block;
+      animation: fadeIn 0.25s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Cards */
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 18px;
+      margin-bottom: 20px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .card-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card-sub {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      margin-bottom: 18px;
+    }
+
+    /* Amount Selector */
+    .amounts-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .amount-btn {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1.5px solid var(--border);
+      color: #fff;
+      font-family: 'Exo 2', sans-serif;
+      font-weight: 800;
+      font-size: 1.15rem;
+      padding: 14px 8px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .amount-btn:hover {
+      border-color: rgba(225, 6, 0, 0.6);
+      background: rgba(225, 6, 0, 0.08);
+    }
+
+    .amount-btn.selected {
+      background: rgba(225, 6, 0, 0.2);
+      border-color: var(--red-primary);
+      color: #fff;
+      box-shadow: 0 0 0 2px rgba(225, 6, 0, 0.25);
+    }
+
+    .custom-amount-wrap {
+      display: none;
+      margin-bottom: 16px;
+    }
+
+    .custom-amount-wrap.visible {
+      display: flex;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.35);
+      border: 1.5px solid var(--red-primary);
+      border-radius: 12px;
+      padding: 4px 14px;
+    }
+
+    .custom-amount-wrap input {
+      width: 100%;
+      background: transparent;
+      border: none;
+      color: #fff;
+      font-size: 1.1rem;
+      font-weight: 700;
+      padding: 10px 0;
+      outline: none;
+    }
+
+    .selected-recap {
+      background: rgba(255, 255, 255, 0.04);
+      border-left: 3px solid var(--red-primary);
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      margin-bottom: 18px;
+      color: #e2e8f0;
+    }
+
+    /* Donation Links */
+    .platform-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .platform-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      padding: 16px 18px;
+      border-radius: 14px;
+      font-weight: 700;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      border: 1px solid rgba(255,255,255,0.12);
+    }
+
+    .platform-btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .platform-onparticipe {
+      background: linear-gradient(135deg, #e10600 0%, #b30500 100%);
+      color: #fff;
+      box-shadow: 0 8px 22px rgba(225, 6, 0, 0.32);
+    }
+
+    .platform-leetchi {
+      background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%);
+      color: #fff;
+      box-shadow: 0 8px 22px rgba(14, 165, 233, 0.25);
+    }
+
+    .platform-helloasso {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      color: #f8fafc;
+      border: 1px solid rgba(74, 222, 128, 0.45);
+    }
+
+    .platform-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .platform-name {
+      font-family: 'Exo 2', sans-serif;
+      font-size: 1.08rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .platform-desc {
+      font-size: 0.8rem;
+      font-weight: 400;
+      opacity: 0.9;
+    }
+
+    .status-tag {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.3);
+    }
+
+    .status-soon {
+      background: rgba(245, 158, 11, 0.2);
+      color: #fbbf24;
+      border: 1px solid rgba(245, 158, 11, 0.5);
+    }
+
+    .arrow-circle {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    /* Sponsoring Packs */
+    .pack-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 12px;
+      transition: border-color 0.2s;
+    }
+
+    .pack-card:hover {
+      border-color: rgba(225, 6, 0, 0.5);
+    }
+
+    .pack-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      gap: 10px;
+    }
+
+    .pack-level {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--red-primary);
+      letter-spacing: 0.06em;
+    }
+
+    .pack-title {
+      font-family: 'Exo 2', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 800;
+    }
+
+    .pack-price {
+      font-family: 'Exo 2', sans-serif;
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: #fbbf24;
+      white-space: nowrap;
+    }
+
+    .pack-perks {
+      list-style: none;
+      font-size: 0.88rem;
+      color: #cbd5e1;
+      margin-bottom: 12px;
+    }
+
+    .pack-perks li {
+      padding-left: 18px;
+      position: relative;
+      margin-bottom: 4px;
+    }
+
+    .pack-perks li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #22c55e;
+      font-weight: 700;
+    }
+
+    .pack-select-btn {
+      width: 100%;
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid rgba(225, 6, 0, 0.6);
+      background: rgba(225, 6, 0, 0.12);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .pack-select-btn:hover {
+      background: var(--red-primary);
+    }
+
+    .helmet-note {
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.84rem;
+      color: #fde68a;
+      margin-top: 14px;
+    }
+
+    /* Sponsor Reservation Form */
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .form-group input, .form-group select {
+      width: 100%;
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 12px;
+      color: #fff;
+      font-size: 0.92rem;
+      outline: none;
+    }
+
+    .form-group input:focus, .form-group select:focus {
+      border-color: var(--red-primary);
+    }
+
+    .submit-sponsor-btn {
+      width: 100%;
+      background: var(--red-primary);
+      color: #fff;
+      border: none;
+      padding: 14px;
+      border-radius: 12px;
+      font-family: 'Exo 2', sans-serif;
+      font-weight: 800;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-top: 6px;
+    }
+
+    /* Social & Share Section */
+    .social-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .social-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 12px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      transition: opacity 0.2s, transform 0.15s;
+    }
+
+    .social-btn:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .btn-fb {
+      background: var(--facebook);
+    }
+
+    .btn-ig {
+      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    }
+
+    .btn-wa {
+      background: var(--whatsapp);
+      color: #062e16;
+      grid-column: span 2;
+      font-size: 0.98rem;
+      padding: 15px;
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.25);
+    }
+
+    .btn-copy {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border);
+      color: #fff;
+      grid-column: span 2;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: #10b981;
+      color: #042f2e;
+      font-weight: 700;
+      padding: 10px 20px;
+      border-radius: 999px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+      opacity: 0;
+      transition: all 0.3s ease;
+      z-index: 999;
+      font-size: 0.9rem;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    footer a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin: 10px 0;
+    }
+
+    @media (max-width: 480px) {
+      .amounts-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .social-grid {
+        grid-template-columns: 1fr;
+      }
+      .btn-wa, .btn-copy {
+        grid-column: span 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- En-tête -->
+    <header class="hero">
+      <div class="logo-badge">
+        <div class="logo-bb">BB</div>
+        <div class="logo-karting">KARTING</div>
+        <div class="logo-03">03</div>
+      </div>
+      <div>
+        <span class="pill-badge">🏆 Sélectionné — Championnat de France Junior 2027 (FFSA Academy)</span>
+      </div>
+      <h1>La passion de Bastien en <span>pôle position</span> : tous avec lui !</h1>
+      <p>Votre soutien, sa victoire ! Participez à l'aventure sportive de Bastien Barba pour la saison 2027 du Championnat de France Junior.</p>
+    </header>
+
+    <!-- Onglets Particuliers / Entreprises -->
+    <div class="tabs" role="tablist">
+      <button class="tab-btn active" id="tab-dons" onclick="switchTab('dons')">❤️ Appel aux Dons</button>
+      <button class="tab-btn" id="tab-sponsors" onclick="switchTab('sponsors')">🤝 Espace Sponsors</button>
+    </div>
+
+    <!-- PANNEAU 1 : APPEL AUX DONS -->
+    <main id="panel-dons" class="section-panel active">
+      <section class="card">
+        <h2 class="card-title">1. Choisissez votre montant</h2>
+        <p class="card-sub">Chaque euro aide à financer les engagements, déplacements et entraînements de Bastien (le cœur sur la main &lt;3).</p>
+
+        <div class="amounts-grid" id="amounts-grid">
+          <button type="button" class="amount-btn" data-amount="5">5 €</button>
+          <button type="button" class="amount-btn" data-amount="10">10 €</button>
+          <button type="button" class="amount-btn selected" data-amount="20">20 €</button>
+          <button type="button" class="amount-btn" data-amount="30">30 €</button>
+          <button type="button" class="amount-btn" data-amount="50">50 €</button>
+          <button type="button" class="amount-btn" data-amount="custom">Autre</button>
+        </div>
+
+        <div class="custom-amount-wrap" id="custom-wrap">
+          <input type="number" id="custom-input" min="1" placeholder="Saisissez votre montant (ex: 100)" />
+          <span style="font-weight: 800; color: var(--text-muted);">€</span>
+        </div>
+
+        <div class="selected-recap" id="recap-text">
+          Montant sélectionné : <strong>20 €</strong> — Cliquez sur la plateforme de votre choix ci-dessous pour finaliser votre don sécurisé.
+        </div>
+
+        <h2 class="card-title" style="margin-top: 8px;">2. Faites un don en ligne</h2>
+        <p class="card-sub">Liens officiels sécurisés de l'association BB Karting 03 :</p>
+
+        <div class="platform-list">
+          <!-- OnParticipe -->
+          <a href="https://www.onparticipe.fr/c/dprDrFIQ" target="_blank" rel="noopener noreferrer" class="platform-btn platform-onparticipe">
+            <div class="platform-info">
+              <span class="platform-name">
+                Cagnotte OnParticipe
+                <span class="status-tag">Disponible</span>
+              </span>
+              <span class="platform-desc">Paiement sécurisé par carte bancaire — Sans création de compte</span>
+            </div>
+            <div class="arrow-circle">➔</div>
+          </a>
+
+          <!-- Leetchi -->
+          <a href="https://www.leetchi.com/c/bastien-pilote-de-karting-415746611?utm_source=native&utm_medium=social_sharing&utm_campaign=pot&u=71207695-c474-4926-98d8-01a1b281c5a5" target="_blank" rel="noopener noreferrer" class="platform-btn platform-leetchi">
+            <div class="platform-info">
+              <span class="platform-name">
+                Cagnotte Leetchi
+                <span class="status-tag">Disponible</span>
+              </span>
+              <span class="platform-desc">Soutien direct à Bastien — Participation rapide en ligne</span>
+            </div>
+            <div class="arrow-circle">➔</div>
+          </a>
+
+          <!-- HelloAsso -->
+          <a href="https://www.helloasso.com/associations/bb-karting-03/collectes/bastien-pilote-de-karting?utm_source=app_ha&utm_campaign=share_campaign_button&utm_medium=android" target="_blank" rel="noopener noreferrer" class="platform-btn platform-helloasso">
+            <div class="platform-info">
+              <span class="platform-name">
+                Collecte HelloAsso (BB Karting 03)
+                <span class="status-tag status-soon">Bientôt disponible / Lien officiel</span>
+              </span>
+              <span class="platform-desc">Plateforme officielle des associations — 0 % de frais</span>
+            </div>
+            <div class="arrow-circle">➔</div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- PANNEAU 2 : SPONSORING ENTREPRISES -->
+    <section id="panel-sponsors" class="section-panel">
+      <div class="card">
+        <h2 class="card-title">Dossier de Partenariat & Sponsoring</h2>
+        <p class="card-sub">Associez l'image de votre entreprise au programme sportif FFSA Academy de Bastien Barba.</p>
+
+        <div class="pack-card">
+          <div class="pack-header">
+            <div>
+              <div class="pack-level">Niveau 1</div>
+              <div class="pack-title">Pack Supporter</div>
+            </div>
+            <div class="pack-price">250 €</div>
+          </div>
+          <ul class="pack-perks">
+            <li>Visibilité de votre entreprise</li>
+            <li>Mentions sur nos réseaux sociaux (Facebook & Instagram)</li>
+            <li>Invitation à l'épreuve de Varennes-sur-Allier</li>
+          </ul>
+          <button type="button" class="pack-select-btn" onclick="selectPack('Pack Supporter (250 €)')">Choisir ce pack</button>
+        </div>
+
+        <div class="pack-card">
+          <div class="pack-header">
+            <div>
+              <div class="pack-level">Niveau 2</div>
+              <div class="pack-title">Pack Bronze</div>
+            </div>
+            <div class="pack-price">500 €</div>
+          </div>
+          <ul class="pack-perks">
+            <li>Ensemble des avantages du Pack Supporter</li>
+            <li>Challenge inter-sponsors sur circuit à prix réduit</li>
+          </ul>
+          <button type="button" class="pack-select-btn" onclick="selectPack('Pack Bronze (500 €)')">Choisir ce pack</button>
+        </div>
+
+        <div class="pack-card">
+          <div class="pack-header">
+            <div>
+              <div class="pack-level">Niveau 3</div>
+              <div class="pack-title">Pack Argent</div>
+            </div>
+            <div class="pack-price">750 €</div>
+          </div>
+          <ul class="pack-perks">
+            <li>Ensemble des avantages du Pack Bronze</li>
+            <li>Visite dans vos locaux avec tenue officielle FFSA Academy</li>
+          </ul>
+          <button type="button" class="pack-select-btn" onclick="selectPack('Pack Argent (750 €)')">Choisir ce pack</button>
+        </div>
+
+        <div class="pack-card">
+          <div class="pack-header">
+            <div>
+              <div class="pack-level">Niveau 4</div>
+              <div class="pack-title">Pack Or</div>
+            </div>
+            <div class="pack-price">1 000 €</div>
+          </div>
+          <ul class="pack-perks">
+            <li>Ensemble des avantages du Pack Argent</li>
+            <li>Passage en radio, médias locaux et régionaux</li>
+          </ul>
+          <button type="button" class="pack-select-btn" onclick="selectPack('Pack Or (1 000 €)')">Choisir ce pack</button>
+        </div>
+
+        <div class="pack-card">
+          <div class="pack-header">
+            <div>
+              <div class="pack-level">Niveau 5 — Sur mesure</div>
+              <div class="pack-title">Pack Privilège</div>
+            </div>
+            <div class="pack-price">2 000 €</div>
+          </div>
+          <ul class="pack-perks">
+            <li>Ensemble des avantages du Pack Or</li>
+            <li>Partenariat évolutif à négocier selon vos objectifs</li>
+          </ul>
+          <button type="button" class="pack-select-btn" onclick="selectPack('Pack Privilège (2 000 €)')">Choisir ce pack</button>
+        </div>
+
+        <div class="helmet-note">
+          <strong>⚠️ Emplacement visuel sur l'équipement :</strong> Aucun marquage visuel n'est autorisé sur la combinaison officielle FFSA Academy. L'intégration du logo de votre entreprise est en revanche possible sur le <strong>casque du pilote</strong>.
+        </div>
+      </div>
+
+      <!-- Réservation Partenariat -->
+      <div class="card" id="sponsor-form-card">
+        <h2 class="card-title">Réserver un partenariat</h2>
+        <p class="card-sub">Pré-remplissez votre demande pour contacter directement l'association BB Karting 03.</p>
+        <form onsubmit="sendSponsorEmail(event)">
+          <div class="form-group">
+            <label for="company-name">Nom de la société *</label>
+            <input type="text" id="company-name" required placeholder="Ex: Garage Dupont" />
+          </div>
+          <div class="form-group">
+            <label for="contact-name">Nom du contact *</label>
+            <input type="text" id="contact-name" required placeholder="Prénom et Nom" />
+          </div>
+          <div class="form-group">
+            <label for="pack-choice">Formule choisie</label>
+            <select id="pack-choice">
+              <option value="Pack Supporter (250 €)">Pack Supporter — 250 €</option>
+              <option value="Pack Bronze (500 €)">Pack Bronze — 500 €</option>
+              <option value="Pack Argent (750 €)">Pack Argent — 750 €</option>
+              <option value="Pack Or (1 000 €)">Pack Or — 1 000 €</option>
+              <option value="Pack Privilège (2 000 €)">Pack Privilège — 2 000 €</option>
+            </select>
+          </div>
+          <button type="submit" class="submit-sponsor-btn">📩 Envoyer ma demande par e-mail</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- RÉSEAUX SOCIAUX & PARTAGE WHATSAPP -->
+    <section class="card">
+      <h2 class="card-title">Suivez & Partagez l'aventure</h2>
+      <p class="card-sub">Aidez-nous à faire connaître le projet de Bastien autour de vous !</p>
+
+      <div class="social-grid">
+        <a href="https://www.facebook.com/BBkarting03" target="_blank" rel="noopener noreferrer" class="social-btn btn-fb">
+          📘 Facebook : BBkarting03
+        </a>
+        <a href="https://www.instagram.com/BBkarting03/" target="_blank" rel="noopener noreferrer" class="social-btn btn-ig">
+          📸 Instagram : @BBkarting03
+        </a>
+        <button type="button" class="social-btn btn-wa" onclick="shareWhatsApp()">
+          💬 Partager cette page sur WhatsApp
+        </button>
+        <button type="button" class="social-btn btn-copy" onclick="copyPageLink()">
+          🔗 Copier le lien (pour bio Instagram / Facebook)
+        </button>
+      </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+      <div><strong>Association BB KARTING 03</strong> — Pilote : Bastien Barba</div>
+      <div class="contact-row">
+        <a href="mailto:bbkarting03@gmail.com">✉️ bbkarting03@gmail.com</a>
+        <a href="tel:+33664008237">📞 06 64 00 82 37</a>
+      </div>
+      <div style="font-size: 0.78rem; margin-top: 6px;">Championnat de France Junior 2027 • FFSA Academy</div>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast">Lien copié dans le presse-papiers !</div>
+
+  <script>
+    let selectedAmount = "20";
+
+    // Gestion des onglets
+    function switchTab(tab) {
+      document.getElementById('tab-dons').classList.toggle('active', tab === 'dons');
+      document.getElementById('tab-sponsors').classList.toggle('active', tab === 'sponsors');
+      document.getElementById('panel-dons').classList.toggle('active', tab === 'dons');
+      document.getElementById('panel-sponsors').classList.toggle('active', tab === 'sponsors');
+    }
+
+    // Sélection des montants
+    const amountButtons = document.querySelectorAll('.amount-btn');
+    const customWrap = document.getElementById('custom-wrap');
+    const customInput = document.getElementById('custom-input');
+    const recapText = document.getElementById('recap-text');
+
+    function updateRecap(val) {
+      if (!val || val === 'custom') {
+        recapText.innerHTML = 'Montant sélectionné : <strong>Montant libre</strong> — Choisissez votre cagnotte ci-dessous.';
+      } else {
+        recapText.innerHTML = `Montant sélectionné : <strong>${val} €</strong> — Cliquez sur la plateforme de votre choix ci-dessous pour finaliser votre don sécurisé.`;
+      }
+    }
+
+    amountButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        amountButtons.forEach(b => b.classList.remove('selected'));
+        btn.classList.add('selected');
+        const amt = btn.getAttribute('data-amount');
+        if (amt === 'custom') {
+          customWrap.classList.add('visible');
+          customInput.focus();
+          selectedAmount = customInput.value || 'custom';
+          updateRecap(selectedAmount);
+        } else {
+          customWrap.classList.remove('visible');
+          selectedAmount = amt;
+          updateRecap(selectedAmount);
+        }
+      });
+    });
+
+    customInput.addEventListener('input', () => {
+      selectedAmount = customInput.value || 'custom';
+      updateRecap(selectedAmount);
+    });
+
+    // Sélection d'un pack sponsor
+    function selectPack(packName) {
+      const select = document.getElementById('pack-choice');
+      select.value = packName;
+      document.getElementById('sponsor-form-card').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Envoi email sponsor
+    function sendSponsorEmail(e) {
+      e.preventDefault();
+      const company = document.getElementById('company-name').value;
+      const contact = document.getElementById('contact-name').value;
+      const pack = document.getElementById('pack-choice').value;
+      const subject = encodeURIComponent(`Demande de Partenariat BB Karting 03 - ${company}`);
+      const body = encodeURIComponent(
+        `Bonjour,
+
+Nous souhaitons soutenir Bastien Barba (Association BB Karting 03) pour le Championnat de France Junior 2027.
+
+` +
+        `Société : ${company}
+` +
+        `Contact : ${contact}
+` +
+        `Formule souhaitée : ${pack}
+
+` +
+        `Merci de nous recontacter pour finaliser le dossier.
+Cordialement.`
+      );
+      window.location.href = `mailto:bbkarting03@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    // Partage WhatsApp
+    function shareWhatsApp() {
+      const pageUrl = window.location.href.startsWith('http') ? window.location.href : '';
+      const message =
+        `🏁 Soutenez Bastien Barba (BB Karting 03), sélectionné pour le Championnat de France Junior 2027 (FFSA Academy) !
+
+` +
+        `❤️ Faites un don en ligne (5€, 10€, 20€, 30€, 50€ ou plus) :
+` +
+        `• OnParticipe : https://www.onparticipe.fr/c/dprDrFIQ
+` +
+        `• Leetchi : https://www.leetchi.com/c/bastien-pilote-de-karting-415746611
+` +
+        `• HelloAsso : https://www.helloasso.com/associations/bb-karting-03/collectes/bastien-pilote-de-karting
+` +
+        (pageUrl ? `
+👉 Toutes les infos et offres sponsors : ${pageUrl}` : '');
+
+      window.open(`https://wa.me/?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // Copier le lien
+    function copyPageLink() {
+      const urlToCopy = window.location.href;
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(urlToCopy).then(showToast);
+      } else {
+        const tempInput = document.createElement('input');
+        tempInput.value = urlToCopy;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        showToast();
+      }
+    }
+
+    function showToast() {
+      const toast = document.getElementById('toast');
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2800);
+    }
+  </script>
+</body>
+</html>
